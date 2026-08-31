@@ -1,2 +1,2 @@
-# First_project
-PRACTISE PURPOSE
+# My First project
+THIS IS FOR PRACTISE PURPOSE
